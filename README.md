@@ -1,2 +1,2 @@
-# clarissa-ungaro.github.io
+# ma-com-new
 Web Communication's first in-class project. 
