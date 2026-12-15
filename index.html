@@ -1,100 +1,156 @@
 <!DOCTYPE html>
-<html lang="it">
+<html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>MA COM - Università degli Studi di Milano</title>
-  
-  <!-- CSS Personalizzato -->
+  <title>MA COM – Università degli Studi di Milano</title>
   <link rel="stylesheet" href="mystyle.css">
-  
-  <!-- Icone Bootstrap per i Social Media, GitHub e Teams -->
+  <!-- Bootstrap Icons (GitHub and Teams) -->
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
 </head>
 <body>
 
-  <!-- NA VIGATION PANEL LATERALE (Menu a tendina / Hamburger) -->
+  <!-- SIDE MENU (hamburger) -->
   <input type="checkbox" id="nav-toggle" class="nav-toggle">
-  <label for="nav-toggle" class="nav-toggle-label" title="Apri Menu">
-    <i class="bi bi-list"></i>
-  </label>
+  <label for="nav-toggle" class="nav-toggle-label" title="Open menu"><i class="bi bi-list"></i></label>
 
   <nav class="side-nav">
     <h2>Menu</h2>
     <ul>
       <li><a href="#hero">Home</a></li>
-      <li><a href="#testimonials">Articoli & Testimonials</a></li>
-      <li><a href="#footer">Contatti & Social</a></li>
+      <li><a href="#news">Latest News</a></li>
+      <li><a href="#testimonials">Testimonials</a></li>
+      <li><a href="#campus">Campus &amp; Map</a></li>
+      <li><a href="#footer">Contacts</a></li>
+    </ul>
+
+    <h2 class="menu-sub">University services</h2>
+    <ul>
+      <li><a href="https://unimia.unimi.it" target="_blank">Unimia</a></li>
+      <li><a href="https://ariel.unimi.it" target="_blank">Ariel</a></li>
     </ul>
   </nav>
 
-  <!-- HERO SECTION (Immagine di sfondo sfocata + Contenuto in primo piano) -->
-  <header class="hero" id="hero">
-    <div class="hero-bg"></div> <!-- Sfondo sfocato -->
-    <div class="hero-overlay"></div> <!-- Velatura scura per leggibilità -->
-    
-    <div class="hero-content">
-      <!-- Foto in primo piano -->
-<img class="hero-photo" src="imgs/primo-piano.jpg" alt="Foto dell'Università degli Studi di Milano">
-    
+  <!-- TOP BAR + COURSE BAR -->
+  <div class="topbar"><span class="wordmark">Università degli Studi di Milano</span></div>
 
-      <!-- Scritte principali -->
+  <div class="coursebar">
+    <h2>Public and Corporate Communication (COM)</h2>
+    <p>Master’s Degree Program</p>
+    <div class="course-links">
+      <a href="#news">News</a>
+      <a href="#testimonials">Testimonials</a>
+      <a href="#campus">Campus</a>
+      <a href="#footer">Contacts</a>
+    </div>
+  </div>
+
+  <!-- HERO: blurred background + photo + text + button -->
+  <header class="hero" id="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-overlay"></div>
+
+    <div class="hero-content">
+      <img class="hero-photo" src="imgs/primo-piano.jpg" alt="Courtyard of the University of Milan">
       <h1 class="main-title">MA COM</h1>
       <p class="subtitle">Communication, from the heart of Milan</p>
-      
-      <!-- Link secondari -->
+
       <div class="quick-links">
-       <a href="https://www.unimi.it" target="_blank">University of Milan</a>
-<a href="https://spes.unimi.it" target="_blank">SPeS</a>
-<a href="https://www.comune.milano.it" target="_blank">City of Milan</a>
-<a href="https://www.turismo.milano.it" target="_blank">Visit Milan</a>
+        <a href="https://www.unimi.it" target="_blank">University of Milan</a>
+        <a href="https://spes.unimi.it" target="_blank">SPeS</a>
+        <a href="https://www.comune.milano.it" target="_blank">City of Milan</a>
+        <a href="https://www.turismo.milano.it" target="_blank">Visit Milan</a>
       </div>
- 
-      <!-- Button Cliccabile (CTA) -->
-      <div class="cta-container">
-        <a href="#testimonials" class="btn-primary">Scopri il Corso</a>
-      </div>
+
+      <a href="#news" class="btn-primary">Explore the programme</a>
     </div>
   </header>
 
-  <!-- SEZIONE ARTICOLI / TESTIMONIALS -->
-  <main class="container" id="testimonials">
-    <h2 class="section-title">Articoli e Testimonials</h2>
-    
-    <div class="cards-grid">
-      <article class="card">
-        <h3>Esperienza degli Studenti</h3>
-        <p>"Studiare Web Communication nel cuore di Milano mi ha permesso di unire teoria e pratica in un ambiente dinamico e stimolante."</p>
-        <span class="author">- Marco R., Studente MA COM</span>
-      </article>
+  <!-- LATEST NEWS (light section) -->
+  <section class="section light" id="news">
+    <div class="container">
+      <h2 class="section-title">The Latest News</h2>
+      <div class="cards-grid">
+        <article class="news-card">
+          <h3>Welcome Day &amp; Networking Event for New Students</h3>
+          <p>Meet professors, alumni and classmates at a day of introductions and group activities designed to expand your professional network from day one.</p>
+          <a href="https://www.unimi.it" target="_blank">Register for the event &rarr;</a>
+        </article>
 
-      <article class="card">
-        <h3>Progetti e Laboratori</h3>
-        <p>"I laboratori pratici offrono un contatto diretto con il mondo del lavoro ed i linguaggi moderni del web design."</p>
-        <span class="author">- Prof.ssa Bianchi</span>
-      </article>
-    </div>
-  </main>
-
-  <!-- FOOTER CON SOCIAL E ICONE -->
-  <footer id="footer">
-    <div class="footer-content">
-      <p>&copy; 2026 MA COM - Università degli Studi di Milano</p>
-      
-      <div class="social-links">
-        <!-- Icona GitHub (Porta al repository) -->
-        <a href="https://github.com/ale66/learn-web-playground-2026-27" target="_blank" aria-label="GitHub Repository">
-          <i class="bi bi-github"></i>
-        </a>
-        
-        <!-- Icona Microsoft Teams (Porta al canale Teams) -->
-         <a href="https://teams.cloud.microsoft" target="_blank" aria-label="Microsoft Teams"></a>
-          <i class="bi bi-microsoft-teams"></i>
-        </a>
-       
+        <article class="news-card">
+          <h3>Admission Ranking Lists Released for A.Y. 2026/2027</h3>
+          <p>Admitted candidates must complete their online enrolment by the deadline.</p>
+          <a href="https://www.unimi.it" target="_blank">Check your ranking status &rarr;</a>
+        </article>
       </div>
     </div>
-  </footer>
+  </section>
 
-</body>
-</html>
+  <!-- ARTICLES / TESTIMONIALS (dark section) -->
+  <section class="section dark" id="testimonials">
+    <div class="container">
+      <h2 class="section-title">Articles &amp; Testimonials</h2>
+      <div class="cards-grid">
+        <article class="card">
+          <h3>Student Experience</h3>
+          <p>“Studying Web Communication in the heart of Milan allowed me to combine theory and practice in a dynamic and stimulating environment.”</p>
+          <span class="author">– Marco R., MA COM student</span>
+        </article>
+
+        <article class="card">
+          <h3>Projects &amp; Labs</h3>
+          <p>“The hands-on labs offer direct contact with the world of work and the modern languages of web design.”</p>
+          <span class="author">– Prof. Bianchi</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- CAMPUS: video + map (light section) -->
+  <section class="section light" id="campus">
+    <div class="container">
+      <div class="cards-grid">
+
+        <div class="panel">
+          <h2>Discover Our Campus</h2>
+          <div class="embed">
+            <iframe
+              src="https://www.youtube.com/embed/b5Wm3bjzX9Y"
+              title="University of Milan campus video"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              referrerpolicy="strict-origin-when-cross-origin"
+              allowfullscreen></iframe>
+          </div>
+          <p><a href="https://youtu.be/b5Wm3bjzX9Y" target="_blank">Watch on YouTube</a></p>
+        </div>
+
+        <div class="panel">
+          <h2>Visit Us</h2>
+          <div class="embed">
+            <iframe
+              src="https://maps.google.com/maps?q=Via+Conservatorio+7,+Milano&z=15&output=embed"
+              title="Map of the course location"
+              loading="lazy"></iframe>
+          </div>
+          <p><a href="https://maps.google.com/?q=Via+Conservatorio+7,+Milano" target="_blank">Open in Maps</a></p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER: GitHub + Teams -->
+  <footer id="footer">
+    <div class="footer-content">
+      <p>Università degli Studi di Milano<br>Via Conservatorio 7, 20122 Milano</p>
+
+      <div class="social-links">
+        <!-- GitHub repository -->
+        <a href="https://github.com/ale66/learn-web-playground-2026-27" target="_blank" aria-label="GitHub Repository"><i class="bi bi-github"></i></a>
+        <!-- Microsoft Teams -->
+        <a href="https://teams.cloud.microsoft" target="_blank" aria-label="Microsoft Teams"><i class="bi bi-microsoft-teams"></i></a>
+      </div>
+
+      <p class="copy">&copy; 2026 MA COM – Università degli Studi di Milano</p>
+    </div>
+  </footer>
